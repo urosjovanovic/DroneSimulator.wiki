@@ -1,4 +1,3 @@
-## TODO:
 * Automatizovanje kretanja drona
  * Ulazak u auto mod podrazumeva animaciju kamere u birds eye view
  * Korisnik definise takce putanje i elevaciju tacaka
