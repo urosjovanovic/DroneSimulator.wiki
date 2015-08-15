@@ -10,9 +10,9 @@
  * Kamera treba da prati drona dok se pomera (LookAt)
  * Kamera treba da se "krece" za dronom da bi se ocuvalo neko predefinisano rastojanje
 * UI Overlay
- * Visina
- * Brzina
- * Nagib (graficki prikaz)
+ * ~~Visina~~
+ * ~~Brzina~~
+ * ~~Nagib (graficki prikaz)~~
  * Meniji
  * Opciono: 2D Mapa
 * Zvuk
