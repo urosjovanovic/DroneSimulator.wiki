@@ -19,6 +19,6 @@
 * ~~Preview kamere na dronu u ostalim pogledima~~
  * ~~U donjem levom uglu renderovati prikaz kamere sa drona (nize rezolucije)~~
 * Vizuelno doterivanje drona
- * Svetla
+ * ~~Svetla~~
  * Rotacija modela kamere (simulacija ziroskopa)
 
