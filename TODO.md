@@ -20,5 +20,6 @@
  * ~~U donjem levom uglu renderovati prikaz kamere sa drona (nize rezolucije)~~
 * Vizuelno doterivanje drona
  * ~~Svetla~~
+ * Blago zanosenje pri vetru
  * Rotacija modela kamere (simulacija ziroskopa)
 
