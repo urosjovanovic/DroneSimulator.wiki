@@ -7,12 +7,13 @@
 * Pathsmoothing za predefinisanu putanju
  * Istraziti online i naci efikasan algoritam
 * Kamera iz prvog lica za coveka na zemlji
- * Kamera treba da prati drona dok se pomera (LookAt)
+ * ~~Kamera treba da prati drona dok se pomera (LookAt)~~
  * Kamera treba da se "krece" za dronom da bi se ocuvalo neko predefinisano rastojanje
 * UI Overlay
  * ~~Visina~~
  * ~~Brzina~~
  * ~~Nagib (graficki prikaz)~~
+ * ~~Iskljucivanje UI-a~~
  * Meniji
  * Opciono: 2D Mapa
 * Zvuk
