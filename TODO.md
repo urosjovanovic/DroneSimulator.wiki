@@ -1,9 +1,9 @@
 * Automatizovanje kretanja drona
- * Ulazak u auto mod podrazumeva animaciju kamere u birds eye view
- * Korisnik definise takce putanje i elevaciju tacaka
+ * ~~Ulazak u auto mod podrazumeva animaciju kamere u birds eye view~~
+ * ~~Korisnik definise takce putanje i elevaciju tacaka~~
  * Korisnik definise da li zeli da primeni path smoothing na zadatu putanju
- * Korisnik pokrece izvrsavanje auto rezima
- * U auto rezimu moguca je i free roam kamera
+ * ~~Korisnik pokrece izvrsavanje auto rezima~~
+ * ~~U auto rezimu moguca je i free roam kamera~~
 * Pathsmoothing za predefinisanu putanju
  * Istraziti online i naci efikasan algoritam
 * Kamera iz prvog lica za coveka na zemlji
@@ -14,7 +14,7 @@
  * ~~Brzina~~
  * ~~Nagib (graficki prikaz)~~
  * ~~Iskljucivanje UI-a~~
- * Meniji
+ * ~~Meniji~~
  * Opciono: 2D Mapa
 * Zvuk
 * ~~Preview kamere na dronu u ostalim pogledima~~
